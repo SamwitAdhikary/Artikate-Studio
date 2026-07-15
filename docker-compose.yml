@@ -1,0 +1,7 @@
+# Only Redis needs a container — Django and Celery run directly via the
+# venv so `manage.py` and `celery` commands behave normally.
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
